@@ -1,0 +1,5 @@
+{
+  "name": "warm-parchment-theme",
+  "owner": { "name": "iArnie" },
+  "plugins": [{ "name": "warm-parchment-theme", "source": "./" }]
+}
