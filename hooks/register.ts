@@ -3,11 +3,11 @@ import type { Register, ThemeSetArgs } from 'claude-code'
 import { makeColors } from './make-colors.js'
 
 // Warm Parchment: warm parchment by day, matte espresso-charcoal by night.
-// Matte oxblood is the signature accent; brass, forest and plum carry meaning.
+// Forest green is the accent; oxblood marks errors, crimson warnings, olive success, plum extras.
 const { theme, problems } = makeColors({
   label: 'Warm Parchment',
   light: {
-    roles: { accent: '#a42424', danger: '#a42424', success: '#276742', warning: '#966217', pro: '#70357d' },
+    roles: { accent: '#2b7350', danger: '#a42424', success: '#4a6b1f', warning: '#c0392b', pro: '#70357d' },
     gray: {
       anchors: {
         'surface-0': '#f3ede0', // Parchment Cream (page)
@@ -20,7 +20,7 @@ const { theme, problems } = makeColors({
     },
   },
   dark: {
-    roles: { accent: '#bf3434', danger: '#bf3434', success: '#45a66c', warning: '#d8a44b', pro: '#a263b4' },
+    roles: { accent: '#3f9a6e', danger: '#bf3434', success: '#9cbf5a', warning: '#d9483f', pro: '#a263b4' },
     gray: {
       anchors: {
         'surface-0': '#161310', // Matte Charcoal

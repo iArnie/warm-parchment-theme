@@ -1,6 +1,6 @@
 # Warm Parchment Theme
 
-A warm, editorial theme for the Claude desktop app. Warm parchment backgrounds and charcoal-ink text, never pure white or black, with matte oxblood red as the main accent. Brass, forest green and plum give the other colors their meaning. Dark mode is a matte espresso-charcoal with the same warm undertone, made as its own design rather than an inverted light mode.
+A warm, editorial theme for the Claude desktop app. Warm parchment backgrounds and charcoal-ink text, never pure white or black, with forest green as the main accent. Oxblood marks errors, crimson marks warnings, and olive and plum carry the other meanings. Dark mode is a matte espresso-charcoal with the same warm undertone, made as its own design rather than an inverted light mode.
 
 ## Install
 
@@ -31,9 +31,10 @@ The theme is drawn by the desktop and mobile apps. The terminal keeps its own co
 | Menus / strips | — | `#2C261F` Dark Umber |
 | Primary text | `#1E1A17` Charcoal Ink | `#F2EADC` Warm Cream |
 | Muted text | `#665B4C` Warm Umber | `#A49885` Warm Stone |
-| Accent & errors | `#A42424` Matte Oxblood | `#BF3434` Warm Matte Crimson |
-| Warning | `#966217` Aged Brass | `#D8A44B` Warm Brass |
-| Success | `#276742` Matte Forest | `#45A66C` Matte Emerald |
+| Accent (links, buttons, usage bars) | `#2B7350` Forest | `#3F9A6E` Matte Emerald |
+| Errors | `#A42424` Matte Oxblood | `#BF3434` Warm Matte Crimson |
+| Warning (and high usage bars) | `#C0392B` Crimson | `#D9483F` Warm Crimson |
+| Success | `#4A6B1F` Olive Forest | `#9CBF5A` Sage |
 | Extra accent | `#70357D` Plum | `#A263B4` Plum |
 
 ## Styling
